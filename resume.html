@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Samuel Haines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <a href="index.html" class="brand-name">Samuel Haines</a>
+        <span class="brand-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link active">Resume</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1 class="page-hero-title">Resume & Experience</h1>
+    <p class="page-hero-sub">Education · Work · Publications · Skills</p>
+  </div>
+
+  <div class="page-content-wrap">
+    <main class="main-content">
+
+      <section class="content-section">
+        <h2 class="section-title">Education</h2>
+
+        <div class="resume-block">
+          <h3>Your University Name</h3>
+          <div class="position">Degree Title · Major / Field of Study</div>
+          <div class="dates">Expected Graduation: Month Year</div>
+          <p>Relevant honors, thesis title, GPA (if strong), or other noteworthy details about your program.</p>
+        </div>
+
+        <div class="resume-block">
+          <h3>Previous Institution (if applicable)</h3>
+          <div class="position">Degree or Certificate</div>
+          <div class="dates">Year – Year</div>
+          <p>A brief note about what you studied or accomplished here.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2 class="section-title">Experience</h2>
+
+        <div class="resume-block">
+          <h3>Organization or Employer Name</h3>
+          <div class="position">Your Job Title or Role</div>
+          <div class="dates">Month Year – Present · City, State</div>
+          <p>Describe your key responsibilities and accomplishments. Focus on impact: what did you do, and why did it matter? Concrete numbers and outcomes are always stronger than vague descriptions.</p>
+        </div>
+
+        <div class="resume-block">
+          <h3>Another Organization</h3>
+          <div class="position">Role Title</div>
+          <div class="dates">Month Year – Month Year · City, State</div>
+          <p>Another description of your work here. What skills did you develop? What did you contribute? Keep each entry focused and readable.</p>
+        </div>
+
+        <div class="resume-block">
+          <h3>Earlier Role or Internship</h3>
+          <div class="position">Title</div>
+          <div class="dates">Year – Year</div>
+          <p>Even earlier or part-time work can be worth including if it's relevant to your field or shows a consistent thread of development.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2 class="section-title">Publications & Writing</h2>
+
+        <div class="resume-block">
+          <h3>"Title of Article, Paper, or Essay"</h3>
+          <div class="position">Journal, Publication, or Conference Name</div>
+          <div class="dates">Month Year</div>
+          <p>A brief note about this piece — what it argues, where it was published, and any notable reception or impact.</p>
+        </div>
+
+        <div class="resume-block">
+          <h3>"Another Publication Title"</h3>
+          <div class="position">Venue or Publisher</div>
+          <div class="dates">Year</div>
+          <p>Another entry. Link out to the full text if possible.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2 class="section-title">Skills & Languages</h2>
+        <div class="resume-block">
+          <p><strong>Languages:</strong> English (native), [Other languages and proficiency levels]</p>
+          <p><strong>Technical:</strong> List relevant software, tools, or methodologies.</p>
+          <p><strong>Research:</strong> Archival research, qualitative analysis, [other relevant skills]</p>
+          <p><strong>Communication:</strong> Public speaking, academic writing, editing</p>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget widget-highlight">
+        <h4 class="widget-title">Download CV</h4>
+        <p class="widget-text">Prefer a PDF version of my full curriculum vitae?</p>
+        <a href="#" class="btn-primary" style="display:block; text-align:center; width:100%;">Download PDF</a>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">References</h4>
+        <p class="widget-text">References available upon request. Feel free to reach out.</p>
+        <a href="contact.html" class="widget-link">Contact me →</a>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Awards & Honors</h4>
+        <ul class="quick-links">
+          <li><span style="font-size:0.88rem; color:var(--text-body);">Award Name · Year</span></li>
+          <li><span style="font-size:0.88rem; color:var(--text-body);">Scholarship · Year</span></li>
+          <li><span style="font-size:0.88rem; color:var(--text-body);">Honor · Year</span></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samuel Haines</span>
+        <span class="footer-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Samuel Haines. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('mobileNav').classList.toggle('open');}</script>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog — Samuel Haines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <a href="index.html" class="brand-name">Samuel Haines</a>
+        <span class="brand-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1 class="page-hero-title">Blog & Writing</h1>
+    <p class="page-hero-sub">Essays · Reflections · Research Notes</p>
+  </div>
+
+  <div class="page-content-wrap">
+    <main class="main-content">
+      <div class="post-list">
+
+        <article class="post-card">
+          <div class="post-meta">
+            <span class="post-date">June 10, 2026</span>
+            <span class="post-category">Essay</span>
+          </div>
+          <h3 class="post-title"><a href="#">Your First Blog Post Title Goes Here</a></h3>
+          <p class="post-excerpt">A compelling opening paragraph that draws readers in. This is where you introduce your main argument or observation, establish why it matters, and give readers a reason to keep reading. Write as you naturally think and speak.</p>
+          <a href="#" class="read-more">Read more →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">
+            <span class="post-date">May 28, 2026</span>
+            <span class="post-category">Research</span>
+          </div>
+          <h3 class="post-title"><a href="#">A Deeper Look at an Important Topic</a></h3>
+          <p class="post-excerpt">Here's where a substantive excerpt goes. Even a few sentences can convey your voice and perspective effectively. The goal is to give readers enough to know whether this post is for them.</p>
+          <a href="#" class="read-more">Read more →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">
+            <span class="post-date">May 14, 2026</span>
+            <span class="post-category">Reflection</span>
+          </div>
+          <h3 class="post-title"><a href="#">Personal Reflection on Something You've Learned</a></h3>
+          <p class="post-excerpt">Reflective writing is often the most engaging kind. When you share what you genuinely think and feel about an experience or idea, readers connect with you on a deeper level than any argument alone can achieve.</p>
+          <a href="#" class="read-more">Read more →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">
+            <span class="post-date">April 30, 2026</span>
+            <span class="post-category">Review</span>
+          </div>
+          <h3 class="post-title"><a href="#">A Book or Resource Worth Your Attention</a></h3>
+          <p class="post-excerpt">Book reviews and resource recommendations are useful to readers and help establish your taste and intellectual range. Include what the work is about, why you found it valuable, and who you'd recommend it to.</p>
+          <a href="#" class="read-more">Read more →</a>
+        </article>
+
+        <article class="post-card">
+          <div class="post-meta">
+            <span class="post-date">April 12, 2026</span>
+            <span class="post-category">Essay</span>
+          </div>
+          <h3 class="post-title"><a href="#">Another Essay Title Showcasing Your Range</a></h3>
+          <p class="post-excerpt">Range is a virtue. Show that you can move between different modes of writing — analytical, personal, historical, practical — and readers will return to see what you do next.</p>
+          <a href="#" class="read-more">Read more →</a>
+        </article>
+
+      </div>
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h4 class="widget-title">Categories</h4>
+        <ul class="category-list">
+          <li><a href="#">Essays <span class="cat-count">4</span></a></li>
+          <li><a href="#">Research <span class="cat-count">3</span></a></li>
+          <li><a href="#">Reflections <span class="cat-count">5</span></a></li>
+          <li><a href="#">Reviews <span class="cat-count">2</span></a></li>
+          <li><a href="#">Announcements <span class="cat-count">1</span></a></li>
+        </ul>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Archive</h4>
+        <ul class="category-list">
+          <li><a href="#">June 2026 <span class="cat-count">2</span></a></li>
+          <li><a href="#">May 2026 <span class="cat-count">3</span></a></li>
+          <li><a href="#">April 2026 <span class="cat-count">2</span></a></li>
+        </ul>
+      </div>
+      <div class="widget widget-highlight">
+        <h4 class="widget-title">Subscribe</h4>
+        <p class="widget-text">Get new posts delivered to your inbox.</p>
+        <a href="contact.html" class="btn-primary" style="display:block; text-align:center; width:100%;">Stay in Touch</a>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samuel Haines</span>
+        <span class="footer-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Samuel Haines. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('mobileNav').classList.toggle('open');}</script>
+</body>
+</html>

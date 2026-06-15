@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Samuel Haines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <a href="index.html" class="brand-name">Samuel Haines</a>
+        <span class="brand-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1 class="page-hero-title">Projects</h1>
+    <p class="page-hero-sub">Research · Writing · Creative Work</p>
+  </div>
+
+  <div class="page-content-wrap">
+    <main class="main-content">
+
+      <section class="content-section">
+        <h2 class="section-title">Current Work</h2>
+        <div class="featured-project" style="margin-bottom:2rem;">
+          <div class="project-label">In Progress</div>
+          <h3 class="project-title">Your Major Project Title Here</h3>
+          <p>This is the place to describe your most significant current work. What is it about? What question does it try to answer? What methods or approaches are you using? Who is the intended audience? Write with enough detail that a curious reader understands the stakes and scope.</p>
+          <p>If you have a draft, a proposal, or related writing you can link to, mention it here.</p>
+        </div>
+      </section>
+
+      <section class="content-section">
+        <h2 class="section-title">All Projects</h2>
+        <div class="project-grid">
+          <div class="project-item">
+            <div class="project-status">Ongoing</div>
+            <h3>Project One</h3>
+            <p>A short description of what this project is, why it matters, and where it stands. Replace with your real work.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-status">Completed</div>
+            <h3>Project Two</h3>
+            <p>A description of a completed project. Link to the final product, paper, or writeup if available.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-status">Ongoing</div>
+            <h3>Project Three</h3>
+            <p>Another project in progress. Be specific — vague project titles tell readers nothing.</p>
+          </div>
+          <div class="project-item">
+            <div class="project-status">Completed</div>
+            <h3>Project Four</h3>
+            <p>A past project that shows your range and capabilities. Even older work belongs here if it represents you well.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h4 class="widget-title">About My Work</h4>
+        <p class="widget-text">A brief note about your overall research agenda or creative direction. What themes connect your projects?</p>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Collaborate</h4>
+        <p class="widget-text">Open to collaboration, consultation, or conversation about shared interests.</p>
+        <a href="contact.html" class="widget-link">Reach out →</a>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Related Writing</h4>
+        <ul class="quick-links">
+          <li><a href="blog.html">Blog posts</a></li>
+          <li><a href="resume.html">Publications</a></li>
+          <li><a href="resources.html">Resources</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samuel Haines</span>
+        <span class="footer-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Samuel Haines. All rights reserved.</p>
+    </div>
+  </footer>
+  <script>function toggleMenu(){document.getElementById('mobileNav').classList.toggle('open');}</script>
+</body>
+</html>

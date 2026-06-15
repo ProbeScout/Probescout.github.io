@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Samuel Haines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <a href="index.html" class="brand-name">Samuel Haines</a>
+        <span class="brand-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()">&#9776;</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <div class="page-hero">
+    <h1 class="page-hero-title">Get in Touch</h1>
+    <p class="page-hero-sub">Questions · Collaboration · Speaking</p>
+  </div>
+
+  <div class="page-content-wrap">
+    <main class="main-content">
+
+      <div class="prose" style="margin-bottom:2rem;">
+        <p>Whether you want to discuss ideas, collaborate on a project, invite me to speak, or just say hello — I'd love to hear from you. I try to respond to every message personally.</p>
+      </div>
+
+      <!-- Contact form — wire up to Formspree, Netlify Forms, or EmailJS for real submissions -->
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" name="name" placeholder="Samuel Haines" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="align-self:flex-start; cursor:pointer; border:none; font-size:1rem;">Send Message</button>
+        <p id="form-status" style="display:none; font-family:var(--font-ui); font-size:0.9rem; color:#2d6a2d; margin-top:0.5rem;">✓ Message sent — I'll be in touch soon.</p>
+      </form>
+
+    </main>
+
+    <aside class="sidebar">
+      <div class="widget">
+        <h4 class="widget-title">Direct Email</h4>
+        <p class="widget-text">Prefer to email directly?</p>
+        <a href="mailto:you@example.com" class="widget-link">you@example.com</a>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Find Me Online</h4>
+        <ul class="quick-links">
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">Academia.edu</a></li>
+        </ul>
+      </div>
+      <div class="widget">
+        <h4 class="widget-title">Speaking</h4>
+        <p class="widget-text">Available for lectures, panels, podcasts, and other engagements. Use the form to inquire.</p>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samuel Haines</span>
+        <span class="footer-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Samuel Haines. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu(){document.getElementById('mobileNav').classList.toggle('open');}
+    function handleSubmit(e) {
+      e.preventDefault();
+      // Wire up to Formspree: action="https://formspree.io/f/YOUR_ID" method="POST"
+      // Or Netlify Forms: add data-netlify="true" to the form tag
+      document.getElementById('form-status').style.display = 'block';
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>

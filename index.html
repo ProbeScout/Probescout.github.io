@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samuel Haines</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="site-brand">
+        <a href="index.html" class="brand-name">Samuel Haines</a>
+        <span class="brand-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle navigation">&#9776;</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="blog.html" class="nav-link">Blog</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="resume.html" class="nav-link">Resume</a>
+      <a href="resources.html" class="nav-link">Resources</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-eyebrow">Welcome</p>
+        <h1 class="hero-title">Samuel Haines</h1>
+        <p class="hero-sub">I write and think about [your field here] — exploring ideas at the intersection of [topic A], [topic B], and [topic C].</p>
+        <div class="hero-actions">
+          <a href="blog.html" class="btn-primary">Read the Blog</a>
+          <a href="about.html" class="btn-secondary">About Me</a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <div class="portrait-placeholder">
+          <span>Your Photo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT + SIDEBAR -->
+  <div class="page-body">
+    <main class="main-content">
+
+      <!-- RECENT POSTS -->
+      <section class="content-section">
+        <h2 class="section-title">Recent Posts</h2>
+        <div class="post-list">
+
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="post-date">June 10, 2026</span>
+              <span class="post-category">Essay</span>
+            </div>
+            <h3 class="post-title"><a href="blog.html">Your First Blog Post Title Goes Here</a></h3>
+            <p class="post-excerpt">A compelling opening sentence that draws readers in and gives them a taste of what this post is about. Replace this with real content when you're ready.</p>
+            <a href="blog.html" class="read-more">Read more →</a>
+          </article>
+
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="post-date">May 28, 2026</span>
+              <span class="post-category">Reflection</span>
+            </div>
+            <h3 class="post-title"><a href="blog.html">Another Interesting Title to Capture Attention</a></h3>
+            <p class="post-excerpt">The opening lines of this post introduce the central idea and invite the reader to keep going. Good writing begins with a strong hook.</p>
+            <a href="blog.html" class="read-more">Read more →</a>
+          </article>
+
+          <article class="post-card">
+            <div class="post-meta">
+              <span class="post-date">May 14, 2026</span>
+              <span class="post-category">Research</span>
+            </div>
+            <h3 class="post-title"><a href="blog.html">A Third Post Showing Range and Depth</a></h3>
+            <p class="post-excerpt">Here's where a thoughtful, substantive excerpt goes. Even a few sentences can convey your voice and perspective effectively.</p>
+            <a href="blog.html" class="read-more">Read more →</a>
+          </article>
+
+        </div>
+        <a href="blog.html" class="all-posts-link">View all posts →</a>
+      </section>
+
+      <!-- FEATURED PROJECT -->
+      <section class="content-section">
+        <h2 class="section-title">Featured Project</h2>
+        <div class="featured-project">
+          <div class="project-label">Current Work</div>
+          <h3 class="project-title">Your Major Project or Research Focus</h3>
+          <p>Describe what you're working on — a thesis, a book, a research project, a creative endeavor. This is the place to highlight your most significant ongoing or completed work and give visitors a clear sense of what you're about.</p>
+          <a href="projects.html" class="btn-primary" style="margin-top:1rem; display:inline-block;">Explore Projects</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="widget">
+        <h4 class="widget-title">About Samuel</h4>
+        <p class="widget-text">A brief two or three sentence bio goes here. Who are you, what do you study or do, and why does your writing matter? Keep it crisp.</p>
+        <a href="about.html" class="widget-link">Full biography →</a>
+      </div>
+
+      <div class="widget">
+        <h4 class="widget-title">Categories</h4>
+        <ul class="category-list">
+          <li><a href="blog.html">Essays <span class="cat-count">4</span></a></li>
+          <li><a href="blog.html">Research <span class="cat-count">3</span></a></li>
+          <li><a href="blog.html">Reflections <span class="cat-count">5</span></a></li>
+          <li><a href="blog.html">Reviews <span class="cat-count">2</span></a></li>
+          <li><a href="blog.html">Announcements <span class="cat-count">1</span></a></li>
+        </ul>
+      </div>
+
+      <div class="widget">
+        <h4 class="widget-title">Quick Links</h4>
+        <ul class="quick-links">
+          <li><a href="resume.html">Download CV / Resume</a></li>
+          <li><a href="resources.html">Recommended Reading</a></li>
+          <li><a href="contact.html">Speaking Inquiries</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+
+      <div class="widget widget-highlight">
+        <h4 class="widget-title">Get in Touch</h4>
+        <p class="widget-text">Interested in collaborating, inviting me to speak, or just want to discuss an idea?</p>
+        <a href="contact.html" class="btn-primary" style="width:100%; text-align:center; display:block;">Contact Me</a>
+      </div>
+
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">Samuel Haines</span>
+        <span class="footer-tagline">Scholar · Writer · Thinker</span>
+      </div>
+      <nav class="footer-nav">
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="resources.html">Resources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p class="footer-copy">&copy; 2026 Samuel Haines. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('mobileNav');
+      nav.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
